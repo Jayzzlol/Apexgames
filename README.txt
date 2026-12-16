@@ -1,6 +1,16 @@
-Rune Tactics
+RUNE TACTICS — UPDATED GAME
 
-Open index.html in a modern web browser to play.
+Files:
+- index.html: Playable browser game with custom SVG rune pieces, Options tab, appearance controls, bot difficulty, ranked mode, and online/friends panel.
+- supabase_setup.sql: Supabase database setup for accounts, friends, and online invitations.
 
-This ZIP contains the latest saved game build found in your files: rune_tactics_ranked_10_ranks.html.
-The Supabase connection settings are configured inside the game; use your project URL and publishable key only. Do not enter a service-role or secret key.
+Run:
+1. Open index.html in a modern browser, or upload the folder contents to your static website host.
+2. Open Options to customize board themes, square colors, team piece colors/outlines, move hints, coordinates, and bot personality. Settings save on this device.
+3. For online friends, run supabase_setup.sql in your Supabase SQL Editor, then enter your project URL and publishable key in the Online & Friends panel.
+
+Security:
+Use only the Supabase project URL and publishable key in the browser. Never expose a service-role key or Supabase secret key in frontend code.
+
+Ranked:
+Ranked opponents use stronger adaptive bot difficulty. Casual mode keeps the selectable difficulty levels.
